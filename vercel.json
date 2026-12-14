@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["sin1"],
+  "functions": {
+    "app.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{tools/**,.do/**,extract_hsg_figures.py,verify_hsg_anh.py,requirements_agent.txt,**/*.db,**/__pycache__/**}"
+    }
+  }
+}

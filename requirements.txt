@@ -1,9 +1,7 @@
+# Thư viện cho webapp (Vercel / DigitalOcean đều đọc file này).
+# Thư viện của crawler/agent và script tools/ nằm ở requirements_agent.txt.
 Flask>=3.0
 gunicorn>=22.0
-pymupdf>=1.24
 psycopg[binary]>=3.1
 requests>=2.31
 Markdown>=3.6
-beautifulsoup4>=4.12
-lxml>=5.0
-markitdown>=0.1
